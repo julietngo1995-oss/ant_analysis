@@ -1,0 +1,31 @@
+nohup: 入力を無視します
+==================================================
+ Starting Sleep & Activity Feature Analysis Pipeline
+==================================================
+Activating conda environment 'tf_env'...
+Scanning parquet files for top tracks using 30 CPU cores...
+Found 58 parquet files.
+Inspecting for full body frames using 30 workers...
+Scanning files:   0%|          | 0/58 [00:00<?, ?it/s]Scanning files:   2%|▏         | 1/58 [02:03<1:57:00, 123.17s/it]Scanning files:   5%|▌         | 3/58 [02:09<31:29, 34.35s/it]   Scanning files:   7%|▋         | 4/58 [02:15<22:00, 24.45s/it]Scanning files:   9%|▊         | 5/58 [02:15<14:29, 16.40s/it]Scanning files:  10%|█         | 6/58 [02:22<11:34, 13.35s/it]Scanning files:  12%|█▏        | 7/58 [02:22<07:51,  9.25s/it]Scanning files:  14%|█▍        | 8/58 [02:23<05:27,  6.55s/it]Scanning files:  16%|█▌        | 9/58 [02:27<04:49,  5.91s/it]Scanning files:  17%|█▋        | 10/58 [02:29<03:47,  4.73s/it]Scanning files:  22%|██▏       | 13/58 [02:29<01:33,  2.07s/it]Scanning files:  24%|██▍       | 14/58 [02:31<01:29,  2.04s/it]Scanning files:  28%|██▊       | 16/58 [02:32<01:01,  1.46s/it]Scanning files:  29%|██▉       | 17/58 [02:33<00:53,  1.30s/it]Scanning files:  31%|███       | 18/58 [02:33<00:42,  1.06s/it]Scanning files:  33%|███▎      | 19/58 [02:34<00:34,  1.12it/s]Scanning files:  34%|███▍      | 20/58 [02:34<00:27,  1.39it/s]Scanning files:  36%|███▌      | 21/58 [02:34<00:23,  1.54it/s]Scanning files:  40%|███▉      | 23/58 [02:35<00:13,  2.54it/s]Scanning files:  43%|████▎     | 25/58 [02:35<00:08,  3.68it/s]Scanning files:  45%|████▍     | 26/58 [02:35<00:07,  4.22it/s]Scanning files:  47%|████▋     | 27/58 [02:35<00:06,  4.88it/s]Scanning files:  48%|████▊     | 28/58 [02:35<00:05,  5.28it/s]Scanning files:  50%|█████     | 29/58 [02:35<00:05,  4.93it/s]Scanning files:  52%|█████▏    | 30/58 [02:36<00:12,  2.22it/s]Scanning files:  53%|█████▎    | 31/58 [02:38<00:22,  1.18it/s]Scanning files:  55%|█████▌    | 32/58 [02:42<00:45,  1.75s/it]Scanning files:  57%|█████▋    | 33/58 [02:47<01:05,  2.63s/it]Scanning files:  59%|█████▊    | 34/58 [03:04<02:40,  6.70s/it]Scanning files:  60%|██████    | 35/58 [03:14<03:02,  7.92s/it]Scanning files:  62%|██████▏   | 36/58 [03:15<02:08,  5.82s/it]Scanning files:  64%|██████▍   | 37/58 [03:18<01:41,  4.82s/it]Scanning files:  66%|██████▌   | 38/58 [03:23<01:41,  5.05s/it]Scanning files:  67%|██████▋   | 39/58 [03:43<02:57,  9.34s/it]Scanning files:  69%|██████▉   | 40/58 [03:44<02:07,  7.08s/it]Scanning files:  71%|███████   | 41/58 [03:47<01:35,  5.62s/it]Scanning files:  72%|███████▏  | 42/58 [03:49<01:15,  4.71s/it]Scanning files:  74%|███████▍  | 43/58 [03:59<01:35,  6.38s/it]Scanning files:  76%|███████▌  | 44/58 [04:00<01:03,  4.54s/it]Scanning files:  78%|███████▊  | 45/58 [04:04<00:56,  4.34s/it]Scanning files:  79%|███████▉  | 46/58 [04:05<00:42,  3.51s/it]Scanning files:  83%|████████▎ | 48/58 [04:05<00:19,  1.93s/it]Scanning files:  84%|████████▍ | 49/58 [04:06<00:13,  1.49s/it]Scanning files:  86%|████████▌ | 50/58 [04:06<00:09,  1.14s/it]Scanning files:  88%|████████▊ | 51/58 [04:06<00:06,  1.02it/s]Scanning files:  91%|█████████▏| 53/58 [04:07<00:03,  1.56it/s]Scanning files:  93%|█████████▎| 54/58 [04:07<00:02,  1.91it/s]Scanning files:  95%|█████████▍| 55/58 [04:07<00:01,  2.05it/s]Scanning files:  97%|█████████▋| 56/58 [04:08<00:00,  2.21it/s]Scanning files:  98%|█████████▊| 57/58 [04:08<00:00,  2.17it/s]Scanning files: 100%|██████████| 58/58 [04:08<00:00,  2.42it/s]Scanning files: 100%|██████████| 58/58 [04:08<00:00,  4.29s/it]
+
+=======================================================
+TOP 10 TRACK IDs WITH MOST FULL-BODY FRAMES
+(Requiring all 10 body points per frame)
+=======================================================
+Rank  | Track ID        | Total Full Frames
+--------------------------------------------------
+1     | 128             | 2,048,212      
+2     | 174             | 2,033,581      
+3     | 74              | 1,939,906      
+4     | 175             | 1,936,341      
+5     | 171             | 1,743,181      
+6     | 73              | 1,719,656      
+7     | 185             | 1,655,998      
+8     | 123             | 1,588,673      
+9     | 104             | 1,568,345      
+10    | 201             | 1,526,075      
+==================================================
+ Pipeline Complete!
+ Sleep Results: /home/juliet/JULIET_3/260126_Ants_24hrs/results/find_top_track//sleep_analysis_results
+ Activity Results: 
+==================================================

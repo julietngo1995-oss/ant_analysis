@@ -1,0 +1,12 @@
+nohup: 入力を無視します
+==================================================
+ Starting Interactive Tickling Analysis Pipeline
+ Allocated CPU Cores for Processing: 20
+==================================================
+--------------------------------------------------
+Running Interactive Tickling Analysis using 20 cores...
+Plotting:   0%|          | 0/2 [00:00<?, ?it/s]Plotting:  50%|█████     | 1/2 [00:02<00:02,  2.25s/it]Plotting: 100%|██████████| 2/2 [00:02<00:00,  1.13s/it]
+==================================================
+ Pipeline Complete!
+ Results saved in: /home/juliet/JULIET_3/260126_Ants_24hrs/results/tickling_analysis_robust_128
+==================================================

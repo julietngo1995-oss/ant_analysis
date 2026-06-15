@@ -1,0 +1,55 @@
+nohup: 入力を無視します
+##################################################
+ 260518 Ant 24h Post-Processing Pipeline
+ Cores : 50        Bin: 1.0s
+##################################################
+==================================================
+ STEP 1 - LEFT/RIGHT FRAME MERGE
+ Cores : 50
+ Input : /home/juliet/JULIET_3/260126_Ants_24hrs/data
+ Output: /home/juliet/JULIET_3/260126_Ants_24hrs/results/260518_post_process/01_merged
+==================================================
+Found 29 chunk pairs.
+Building global frame timeline from parquet metadata...
+Total global frames across all chunks: 2,469,841
+Merging chunks:   0%|          | 0/29 [00:00<?, ?it/s]Merging chunks:   0%|          | 0/29 [05:23<?, ?it/s]
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/concurrent/futures/process.py", line 246, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/concurrent/futures/process.py", line 205, in _process_chunk
+    return [fn(*args) for args in chunk]
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/concurrent/futures/process.py", line 205, in <listcomp>
+    return [fn(*args) for args in chunk]
+  File "/home/juliet/JULIET_3/260126_Ants_24hrs/260518_post_processing_analysis/01_merge_frame.py", line 142, in worker_merge_chunk
+    wide.to_pickle(out_path)
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/pandas/core/generic.py", line 3184, in to_pickle
+    to_pickle(
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/pandas/io/pickle.py", line 103, in to_pickle
+    with get_handle(
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/pandas/io/common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: '/home/juliet/JULIET_3/260126_Ants_24hrs/results/260518_post_process/01_merged/merged_chunk000.pkl'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/juliet/JULIET_3/260126_Ants_24hrs/260518_post_processing_analysis/01_merge_frame.py", line 206, in <module>
+    main()
+  File "/home/juliet/JULIET_3/260126_Ants_24hrs/260518_post_processing_analysis/01_merge_frame.py", line 183, in main
+    for res in tqdm(ex.map(worker_merge_chunk, tasks),
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/tqdm/std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/concurrent/futures/process.py", line 562, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/concurrent/futures/_base.py", line 609, in result_iterator
+    yield fs.pop().result()
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/concurrent/futures/_base.py", line 446, in result
+    return self.__get_result()
+  File "/home/juliet/miniconda3/envs/tf_env/lib/python3.9/concurrent/futures/_base.py", line 391, in __get_result
+    raise self._exception
+PermissionError: [Errno 13] Permission denied: '/home/juliet/JULIET_3/260126_Ants_24hrs/results/260518_post_process/01_merged/merged_chunk000.pkl'

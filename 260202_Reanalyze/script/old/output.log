@@ -1,0 +1,86 @@
+nohup: 入力を無視します
+Starting job on shilab-cpu at 2026年  3月  4日 水曜日 11:46:09 JST
+Server Initialized. utilizing 112 CPU cores for parallel processing.
+
+Loading Cluster Log...
+
+==================================================
+STARTING ACTIVITY FEATURE ANALYSIS
+==================================================
+Parallelizing Individual Activity Heatmaps (13 tasks)...
+  -> Completed dist_mean
+  -> Completed dist_travelled
+  -> Completed Entropy_Inner
+  -> Completed Entropy_Outer
+  -> Completed Median_Speed
+  -> Completed Total_Move_Time
+  -> Completed visit_count
+  -> Completed Predictability_Inner
+  -> Completed Predictability_Outer
+  -> Completed ratio
+  -> Completed pct_time_food
+  -> Completed pct_time_water
+  -> Completed pct_out_nest
+
+Parallelizing 2x3 Subplot Grids...
+  -> Completed Grid Page 1
+  -> Completed Grid Page 2
+
+==================================================
+ STARTING UNSUPERVISED CLUSTERING (UMAP + DBSCAN)
+==================================================
+
+----------------------------------------
+ Processing Phase: BEFORE_LIGHT (n=34 ants)
+----------------------------------------
+--> Running UMAP 3D (neighbors=15)...
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+--> Running DBSCAN on 3D data...
+    Found 3 clusters.
+    Saved static 2D UMAP scatter to: result/results/clustering
+
+----------------------------------------
+ Processing Phase: BEFORE_DARK (n=12 ants)
+----------------------------------------
+--> Running UMAP 3D (neighbors=6)...
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+--> Running DBSCAN on 3D data...
+    Found 0 clusters.
+    Saved static 2D UMAP scatter to: result/results/clustering
+
+----------------------------------------
+ Processing Phase: AFTER_LIGHT (n=34 ants)
+----------------------------------------
+--> Running UMAP 3D (neighbors=15)...
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+--> Running DBSCAN on 3D data...
+    Found 1 clusters.
+    Saved static 2D UMAP scatter to: result/results/clustering
+
+----------------------------------------
+ Processing Phase: AFTER_DARK (n=34 ants)
+----------------------------------------
+--> Running UMAP 3D (neighbors=15)...
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+--> Running DBSCAN on 3D data...
+    Found 3 clusters.
+    Saved static 2D UMAP scatter to: result/results/clustering
+
+==================================================
+STARTING SPATIAL DISTRIBUTION ANALYSIS
+==================================================
+Found 139 raw CSV files. Parallel parsing and filtering coordinates...
+
+Loaded 14656447 frame-by-frame coordinate points. Calculating probabilities...
+
+Generating Aggregate Cluster Spatial Heatmaps (Sequential)...
+
+Parallelizing Individual Ant Spatial Plots (1 tasks)...
+  -> Completed Spatial Plot for Ant 5
+
+All pipeline tasks completed successfully.
+Job finished at 2026年  3月  4日 水曜日 11:46:58 JST

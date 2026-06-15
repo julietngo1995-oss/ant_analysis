@@ -1,0 +1,193 @@
+nohup: 入力を無視します
+==================================================
+ Starting Sleep & Activity Feature Analysis Pipeline
+==================================================
+Activating conda environment 'tf_env'...
+Running Sleep analysis script...
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:323: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.barplot(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/spectral.py:548: UserWarning: Spectral initialisation failed! The eigenvector solver
+failed. This is likely due to too small an eigengap. Consider
+adding some noise or jitter to your data.
+
+Falling back to random initialisation!
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:109: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations.
+  plt.tight_layout()
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:147: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations.
+  plt.tight_layout()
+/mnt/shared2/JULIET/260126_code_refine/script_260316/sleep_features_analysis.py:166: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  g = sns.catplot(
+Loading Sleep Raw Data and Stimulations...
+Calculating Unified Hourly Bins...
+Generating Continuous Timeline Plot...
+Extracting features per Track ID from Unified Bins...
+Generating General Colony 1-Hour Phase Bar Plot...
+Performing Clustering Analysis...
+ -> Generated clustering for Individual_Mean_Whole_Sleep (Saved to Clustered_Individual_Mean_Whole_Sleep.csv)
+ -> Generated clustering for Individual_Mean_Before_Sleep (Saved to Clustered_Individual_Mean_Before_Sleep.csv)
+ -> Generated clustering for Individual_Mean_During_Sleep (Saved to Clustered_Individual_Mean_During_Sleep.csv)
+ -> Generated clustering for Individual_Mean_After_Sleep (Saved to Clustered_Individual_Mean_After_Sleep.csv)
+ -> Generated clustering for Individual_Mean_Before_1h_Sleep (Saved to Clustered_Individual_Mean_Before_1h_Sleep.csv)
+ -> Generated clustering for Individual_Mean_During_1h_Sleep (Saved to Clustered_Individual_Mean_During_1h_Sleep.csv)
+ -> Generated clustering for Individual_Mean_After_1h_Sleep (Saved to Clustered_Individual_Mean_After_1h_Sleep.csv)
+ -> Generated clustering for Global_Phases_Sleep (Saved to Clustered_Global_Phases_Sleep.csv)
+ -> Generated clustering for 1Hour_Phases_Sleep (Saved to Clustered_1Hour_Phases_Sleep.csv)
+ -> Generated clustering for All_7_Features_Sleep (Saved to Clustered_All_7_Features_Sleep.csv)
+Success! All clustering tasks complete. Check output directory: /home/juliet/JULIET/260126_code_refine/results/pipeline_run_20260319_132739/sleep_analysis/sleep_analysis_results
+Running Activity analysis script...
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:318: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.boxplot(data=plot_df.dropna(), x='Phase', y='Value', ax=axes_box[i], palette='viridis', showfliers=False)
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:318: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.boxplot(data=plot_df.dropna(), x='Phase', y='Value', ax=axes_box[i], palette='viridis', showfliers=False)
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:318: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.boxplot(data=plot_df.dropna(), x='Phase', y='Value', ax=axes_box[i], palette='viridis', showfliers=False)
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:318: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.boxplot(data=plot_df.dropna(), x='Phase', y='Value', ax=axes_box[i], palette='viridis', showfliers=False)
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:318: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.boxplot(data=plot_df.dropna(), x='Phase', y='Value', ax=axes_box[i], palette='viridis', showfliers=False)
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:318: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.boxplot(data=plot_df.dropna(), x='Phase', y='Value', ax=axes_box[i], palette='viridis', showfliers=False)
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:130: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  plt.legend()
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:130: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  plt.legend()
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:130: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  plt.legend()
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:130: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  plt.legend()
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:130: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  plt.legend()
+/home/juliet/miniconda3/envs/tf_env/lib/python3.9/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+/mnt/shared2/JULIET/260126_code_refine/script_260316/activity_features_analysis.py:130: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  plt.legend()
+Loading Activity Data and Stimulations...
+Converting 1-sec data into 5-minute bins...
+Generating V2 Activity Heatmaps with Stimulus Pulses...
+Generating Continuous Timeline Plot...
+Extracting Phase Features...
+Generating Phase Box Plots...
+
+Executing 7 independent clustering pipelines...
+
+Starting Clustering Pipeline for: 1_Activity_Total
+ -> Clusters found: 7
+
+Starting Clustering Pipeline for: 2_Activity_Global_Pre
+ -> Clusters found: 11
+
+Starting Clustering Pipeline for: 3_Activity_Global_Stim
+ -> Clusters found: 11
+
+Starting Clustering Pipeline for: 4_Activity_Global_Post
+ -> Clusters found: 7
+
+Starting Clustering Pipeline for: 5_Activity_1Hour_Before
+ -> Clusters found: 9
+
+Starting Clustering Pipeline for: 6_Activity_1Hour_During
+ -> Clusters found: 8
+
+Starting Clustering Pipeline for: 7_Activity_1Hour_After
+ -> Clusters found: 7
+
+Success! All 7 clustering tasks and visualizations complete. Results saved to: /home/juliet/JULIET/260126_code_refine/results/pipeline_run_20260319_132739/activity_calculation/
+==================================================
+ Pipeline Complete!
+ Sleep Results: /home/juliet/JULIET/260126_code_refine/results/pipeline_run_20260319_132739/sleep_analysis//sleep_analysis_results
+ Activity Results: /home/juliet/JULIET/260126_code_refine/results/pipeline_run_20260319_132739/activity_calculation/
+==================================================
